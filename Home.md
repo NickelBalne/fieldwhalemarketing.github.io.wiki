@@ -20,7 +20,7 @@ Contact Information
 If a User has any questions concerning FieldWhale App or the Website, this Agreement, the Services, or anything related to any of the foregoing, FieldWhale customer support can be reached at the following email address: contact@ecoihub.com or via the contact information available from the following hyperlink: http://www.ecoihub.com/about.html
 In accordance with the Information Technology Act, 2000, and the rules made thereunder, if you have any grievance with respect to the Website or the service, including any discrepancies and grievances with respect to the processing of information, you can contact our Grievance Officer at:
 
-Name: Drupad Raja
+Name: Partha Reddy Bijjam
 
 Address: IHUB Technologies Pvt Ltd, 2nd floor, The Auster, Plot No:4, Beside Rainbow Children's Clinic, Khanamet, Opposite Shilparamam, Hi-Tech City, Hyderabad-81.
 
